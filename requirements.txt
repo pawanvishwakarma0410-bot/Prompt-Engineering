@@ -1,0 +1,2 @@
+# No external Python packages are required.
+# This repository contains prompt engineering examples and Markdown documentation only.
